@@ -3,7 +3,7 @@
 用法: tab_requests.py <sheetId> [新分頁標題] [最後資料列]   有標題時一併 addSheet（用同一個 sheetId）。
       tab_requests.py <sheetId> --checkbox-only <最後資料列>"""
 import json, sys
-MEMBERS = ["Jamie", "Joe", "Shan", "Ryan"]  # 新成員加在這裡
+MEMBERS = ["Jamie", "Joe", "Shan", "Ryan", "Elain"]  # 新成員加在這裡
 CATS = {"規劃": (.79, .86, .98), "開發": (.72, .88, .80), "部署": (.99, .85, .70),
         "維護": (1, .95, .70), "文件": (.87, .82, .96), "其他": (.88, .88, .88)}
 sid = int(sys.argv[1])
