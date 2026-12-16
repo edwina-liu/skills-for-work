@@ -1,0 +1,19 @@
+{
+  "myself": {"accountId": "me"},
+  "search": {"isLast": true, "issues": [
+    {"id": "123", "key": "SUP-8", "fields": {
+      "summary": "需求文件", "issuetype": {"name": "Task", "hierarchyLevel": 0},
+      "subtasks": [], "resolutiondate": "2026-12-06T16:01:00.000+0000",
+      "assignee": {"accountId": "me"}, "customfield_11100": 2
+    }}
+  ]},
+  "worklog": {"startAt": 0, "total": 3, "worklogs": [
+    {"id": "10", "started": "2026-12-07T00:00:00.000+0800", "author": {"accountId": "me"}, "timeSpentSeconds": 600},
+    {"id": "11", "started": "2026-12-08T01:00:00.000+0800", "author": {"accountId": "me"}, "timeSpentSeconds": 600},
+    {"id": "12", "started": "2026-12-09T01:00:00.000+0800", "author": {"accountId": "me"}, "timeSpentSeconds": 600}
+  ]},
+  "changelog": {"startAt": 0, "total": 2, "values": [
+    {"id": "1", "items": [{"fieldId": "assignee", "from": null, "to": "me"}]},
+    {"id": "2", "items": [{"fieldId": "resolution", "from": null, "to": "1"}]}
+  ]}
+}
